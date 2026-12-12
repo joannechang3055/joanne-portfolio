@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Joanne Chang — marketing, brand building and visual storytelling portfolio."><title>Joanne Chang — Portfolio</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/site.css"><style>
+/* Homepage opening: shorter, still-image dissolve and moving name reveal. */
+.opening-scroll{height:138svh!important;min-height:138svh!important;overflow:clip}
+.opening-scroll .opening-photo{will-change:opacity;}
+.opening-scroll .opening-word{will-change:opacity,transform,filter}
+/* Make the opening descriptor easier to read beneath the name. */
+.opening-scroll .opening-afterline{top:84%;gap:20px}
+.opening-scroll .opening-afterline span{width:clamp(120px,18vw,260px);height:2px}
+.opening-scroll .opening-afterline small{font-size:11px;letter-spacing:.20em}
+@media(max-width:820px){.opening-scroll{height:132svh!important;min-height:132svh!important}.opening-scroll .opening-afterline{top:81%;gap:16px}.opening-scroll .opening-afterline small{font-size:8px;letter-spacing:.14em}}
+@media(prefers-reduced-motion:reduce){.opening-scroll{height:auto!important;min-height:100svh!important}}
+
+/* Chapter dashboard — editorial card layout */
+.chapter-dashboard{padding:clamp(68px,9vw,128px) max(3vw,24px) 70px;background:#f5f1e9}
+.chapter-heading{display:grid;grid-template-columns:1fr minmax(220px,350px);align-items:end;gap:30px;margin:0 auto 48px;max-width:1600px}
+.chapter-date{grid-column:1/-1;font-size:9px;letter-spacing:.2em;color:#85847a;text-transform:uppercase}
+.chapter-heading h2{font:clamp(58px,8vw,112px)/.94 var(--serif);letter-spacing:-.07em;margin:0}
+.chapter-heading h2 em{font-weight:400}
+.chapter-heading p{font:italic clamp(16px,1.5vw,21px)/1.5 var(--serif);color:#77766e;max-width:340px;margin:0 0 8px}
+.chapter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.5vw,24px);align-items:start;max-width:1600px;margin:auto}
+.chapter-card{height:clamp(390px,43vw,620px);position:relative;overflow:hidden;display:block;color:#fff;background:#d8d5cc;isolation:isolate}
+.chapter-card:nth-child(2){margin-top:clamp(24px,3vw,54px)}
+.chapter-card:nth-child(3){margin-top:clamp(48px,5vw,88px)}
+.chapter-card img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .8s;filter:saturate(.86)}
+.chapter-shade{position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(20,23,19,.68));z-index:1}
+.chapter-label{position:absolute;left:clamp(18px,2vw,30px);bottom:clamp(110px,11vw,145px);z-index:2;font-size:9px;letter-spacing:.2em}
+.chapter-title{position:absolute;left:clamp(18px,2vw,30px);bottom:clamp(55px,5.5vw,78px);z-index:2;font:clamp(34px,4vw,58px)/1 var(--serif);letter-spacing:-.045em}
+.chapter-desc{position:absolute;left:clamp(18px,2vw,30px);right:18px;bottom:clamp(22px,2vw,30px);z-index:2;font-size:clamp(9px,.85vw,12px);line-height:1.5}
+.chapter-card:hover img{transform:scale(1.045);filter:saturate(1)}
+.chapter-foot{max-width:1600px;margin:48px auto 0;padding-top:18px;border-top:1px solid #d8d4c9;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.chapter-foot span{font-size:8px;letter-spacing:.18em;color:#85847a;margin-right:auto}
+.chapter-foot a{font:italic 14px var(--serif);border-bottom:1px solid #c7c2b7;padding-bottom:4px}
+.chapter-foot a i{font:normal 10px var(--sans);margin-left:6px}
+@media(max-width:760px){.chapter-dashboard{padding:65px 20px 45px}.chapter-heading{display:block;margin-bottom:28px}.chapter-heading h2{font-size:clamp(48px,13vw,76px);margin:12px 0}.chapter-heading p{max-width:290px}.chapter-grid{grid-template-columns:1fr;gap:16px}.chapter-card,.chapter-card:nth-child(2),.chapter-card:nth-child(3){height:68vh;min-height:430px;max-height:620px;margin-top:0}.chapter-foot{gap:16px}.chapter-foot span{width:100%}}
+</style></head><body>
+<header class="topbar"><div class="wrap nav"><a class="logo" href="index.html">Joanne Chang.</a><button class="navtoggle" aria-label="Toggle navigation">Menu</button><nav class="navlinks"><a href="index.html">Work</a><a href="about.html">About</a><a href="connect.html">Contact</a></nav></div></header>
+<main class="home-redesign">
+<section class="opening-scroll" id="top" aria-label="Joanne Chang introduction">
+  <div class="opening-meta"><span>Marketing · Brand building · Visual storytelling</span><span>Based in Vancouver, Canada</span></div>
+  <div class="opening-pin"><div class="opening-stage">
+    <div class="opening-word opening-word-top">JOANNE</div>
+    <div class="opening-word opening-word-bottom">CHANG.</div>
+    <div class="opening-afterline" aria-hidden="true"><span></span><small>MARKETING · BRAND BUILDING · VISUAL STORYTELLING</small></div>
+    <div class="opening-photo opening-photo-back"><img src="assets/cover-rhibbon.webp" alt="Rhibbon brand and product display"></div>
+    <div class="opening-photo opening-photo-side"><img src="assets/cover-youtube.webp" alt="A moment from Joanne's video work"></div>
+    <div class="opening-photo opening-photo-main"><img src="assets/joanne-portrait.webp" alt="Joanne Chang in Banff"></div>
+    <div class="opening-photo opening-photo-extra opening-photo-langley"><img src="assets/cover-langley.webp" alt="Langley Farm Market seasonal project"></div>
+    <div class="opening-photo opening-photo-extra opening-photo-salvation"><img src="assets/cover-salvation-army.webp" alt="The Salvation Army youth event"></div>
+    <div class="opening-scroll-hint">SCROLL TO REVEAL</div>
+  </div></div>
+</section>
+<section class="chapter-dashboard" id="selected-work">
+ <div class="chapter-heading">
+  <div class="chapter-date">MARKETING · CREATIVE · PROJECTS</div>
+  <h2>A life, <em>in chapters.</em></h2>
+  <p>A place to explore the work, ideas and experiences that keep me curious.</p>
+ </div>
+ <div class="chapter-grid">
+  <a class="chapter-card chapter-business" href="rhibbon.html">
+   <img src="assets/cover-rhibbon.webp" alt="Rhibbon wellness products and brand display">
+   <span class="chapter-shade"></span><span class="chapter-label">01 / BUILD</span>
+   <span class="chapter-title">Business</span>
+   <span class="chapter-desc">Rhibbon · Brand building · The work behind it</span>
+  </a>
+  <a class="chapter-card chapter-career" href="salvation-army.html">
+   <img src="assets/cover-salvation-army.webp" alt="The Salvation Army campaign and community work">
+   <span class="chapter-shade"></span><span class="chapter-label">02 / GROW</span>
+   <span class="chapter-title">Career</span>
+   <span class="chapter-desc">Campaigns · Experience · Possibilities</span>
+  </a>
+  <a class="chapter-card chapter-personal" href="youtube.html">
+   <img src="assets/cover-youtube.webp" alt="Video storytelling and personal creative work">
+   <span class="chapter-shade"></span><span class="chapter-label">03 / LIVE</span>
+   <span class="chapter-title">Personal</span>
+   <span class="chapter-desc">Video · Travel · Everyday stories</span>
+  </a>
+ </div>
+ <div class="chapter-foot"><span>ALSO IN THE ARCHIVE</span><a href="langley-farm-market.html">Langley Farm Market <i>↗</i></a><a href="about.html">A little about me <i>↗</i></a><a href="connect.html">Get in touch <i>↗</i></a></div>
+</section>
+<section class="closing closing-redesign"><div class="wrap"><div class="eyebrow">Beyond the work</div><h2>Still curious.<br><span class="italic">Always making.</span></h2><p>Get to know the person behind the projects, or get in touch about something you’re working on.</p><div class="closing-links"><a href="about.html">A little about me</a><a href="connect.html">Have a project in mind? Let’s talk.</a></div></div></section>
+</main><footer class="footer"><div class="wrap">© 2026 Joanne Chang · Portfolio</div></footer>
+<script>
+const toggle=document.querySelector('.navtoggle'),links=document.querySelector('.navlinks');
+if(toggle&&links)toggle.addEventListener('click',()=>links.classList.toggle('open'));
+const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const opening=document.querySelector('.opening-scroll');
+const photos=[...document.querySelectorAll('.opening-photo')];
+const words=[...document.querySelectorAll('.opening-word')];
+function updateOpening(){
+ if(!opening||reduceMotion)return;
+ const rect=opening.getBoundingClientRect();
+ const distance=Math.max(1,opening.offsetHeight-window.innerHeight);
+ const progress=Math.min(1,Math.max(0,-rect.top/distance));
+ const clamp=(v)=>Math.min(1,Math.max(0,v));
+ const ease=(v)=>{v=clamp(v);return v*v*(3-2*v)};
+
+ // Keep the collage still. It gently fades rather than drifting away.
+ const photoFade=ease((progress-.04)/.30);
+ photos.forEach(el=>{
+   el.style.opacity=String(1-.92*photoFade);
+   el.style.transform='';
+ });
+
+ // Bring the name in early, hold it briefly, then let it travel downward
+ // and fade as the opening releases into the next section.
+ const nameIn=ease((progress-.10)/.18);
+ const nameOpacity=nameIn;
+ const travel=clamp((progress-.30)/.52);
+ const down=travel*clamp(window.innerHeight*.19);
+ words.forEach((el,i)=>{
+   el.style.opacity=String(nameOpacity);
+   el.style.filter='none';
+   el.style.transform=`translate(-50%,${i===0?'-50%':'50%'}) translateY(${down}px)`;
+ });
+
+ const afterline=document.querySelector('.opening-afterline');
+ if(afterline){
+   const lineIn=ease((progress-.27)/.16);
+   const lineOpacity=lineIn;
+   afterline.style.opacity=String(lineOpacity);
+   afterline.style.transform=`translate(-50%,${12+(travel*window.innerHeight*.12)}px)`;
+ }
+ const hint=document.querySelector('.opening-scroll-hint');
+ if(hint){hint.style.opacity=String(1-ease(progress/.16));}
+}
+if(!reduceMotion){window.addEventListener('scroll',updateOpening,{passive:true});window.addEventListener('resize',updateOpening);updateOpening()}else{
+ // Keep the introduction readable when visitors prefer reduced motion.
+ photos.forEach(el=>el.style.opacity='1');
+ words.forEach((el,i)=>{el.style.opacity='1';el.style.filter='none';el.style.transform=`translate(-50%,${i===0?'-50%':'50%'})`});
+ const afterline=document.querySelector('.opening-afterline');
+ if(afterline){afterline.style.opacity='1';afterline.style.transform='none';}
+}
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.mag-project').forEach(el=>observer.observe(el));
+</script>
+</body></html>
